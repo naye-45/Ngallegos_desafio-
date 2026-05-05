@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Mi juego </title>
+
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;    
+            background-color: black;
+            color: white;
+            text-align: center;
+            
+            
+            animation: parpadeo 2s infinite;
+            transition: background-color 3s;
+        }
+
+        
+        body:hover {
+            background-color: #000000;
+        }
+
+        @keyframes parpadeo {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+        
+.contenedor {
+  max-width: 300px;
+}
+.opcion {
+  display: block;
+  background: #3e1629;
+  border: 1px solid #444444eb;
+  border-radius: 8px;
+  padding: 14px 18px;
+  color: white;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+
+.opcion:hover {
+  background: #0f3460;
+}
+  </style>
+
+
+</head>
+<body bgcolor="black" text="white" >
+
+<div class="lluvia"> <div>
+  
+<div class="contenedor">
+
+<h1 style="color:red;"><strong>"Una casa de terror "</strong> </h1>
+
+<img src="casa.jpg" alt="Casa embrujada" width="200" >
+
+
+<p> Es  una  noche lluviosa y necesitas refugio     </p>
+<p>El viento es frio y la calle esta completamente vacia </p>
+<p> Mientras  vas caminando, ves una casa que no habias notado antes   </p>
+<p>Se ve oscura pero tambien extrañamente llamativa </p>
+<p>Te acercas lentamente y notas que la puerta esta entreabierta </p>
+
+<img src="c.png" alt="Casa embrujada" width="200" >
+
+<p> De pronto , el sonido de la lluvia cambia  </p>
+<p>Ya no es solo agua ahora se mezclan con  pequeños susurros </p>
+<p>Tambien escuchas golpes suaves  contra un cristal desde el interior</p>
+<p>Te quedas en silencio, sintiendo un leve escalofrio </p>
+<p>No sabes si es el viento o alguien esta ahi dentro </p>
+<p> Podrias irte, pero algo te detiene </p>
+<p>Entonces la escuchas, muy cerca de ti </p>
+
+<p style="color:rgb(255, 0, 93);"><strong>"Al fin llegaste"</strong></p>
+
+<p> ¿Te atreves a descubrir quien te espera ahi ?</p>
+
+
+    <ul style="list-style:none; padding:0;">
+
+        <li><a href="sala.html" class="opcion"> Revisar la sala </a></li>
+
+        <li> <a href="dormitorio.html" class="opcion"> Descansar en el dormitorio </a></li>
+    
+
+    </ul>
+    
+</body>
+</html>
